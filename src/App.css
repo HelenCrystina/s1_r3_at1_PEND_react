@@ -1,0 +1,133 @@
+.main {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: #7d212bbb;
+  width: 350px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  align-items: center;
+}
+
+.addProduct {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 3px;
+}
+
+.button-adicionar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-adicionar {
+  margin-top: 10px;
+  width: 120px;
+}
+
+.lista {
+  margin-top: 30px;
+  width: 300px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-nome,
+.input-qtd {
+  width: 90%;
+  padding: 8px 16px;
+  font-size: 16px;
+  color: #333;
+  background-color: #f4f4f9;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.btn-adicionar {
+  width: 100%;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-adicionar:hover {
+  color: #f8f8f8;
+  background-color: #90111178;
+}
+
+.btn-remover {
+  background-color: #ff4d4f;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn-remover:hover {
+  color: #5b0c0d;
+  background-color: #ff1f23;
+}
+
+
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-items: flex-start;
+  margin-top: 60px;
+}
+
+.qtd {
+  margin-top: -13px
+}
+
+.qtd,
+.nome,
+.titulo {
+  color: white;
+}
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 15px;
+  }
+
+  .btn-adicionar,
+  .btn-remover {
+    width: 100%;
+  }
+
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
